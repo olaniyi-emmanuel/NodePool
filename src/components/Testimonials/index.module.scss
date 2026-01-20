@@ -1,0 +1,261 @@
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ebf5f4;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  height: 788px;
+  overflow: hidden;
+  row-gap: 60px;
+
+  .text {
+    display: inline-flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    margin-right: 314px;
+    margin-left: 314px;
+    row-gap: 40px;
+
+    .testimonialsFromOurC {
+      flex-shrink: 0;
+      line-height: 36px;
+      letter-spacing: 0;
+      color: var(--Default-Black, #000000);
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 50px;
+      font-weight: 600;
+    }
+
+    .atEuLobortisPretiumT {
+      flex-shrink: 0;
+      width: 703px;
+      height: 12px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: var(--Default-Black, #000000);
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 16px;
+    }
+  }
+
+  .cards {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: flex-end;
+    align-self: stretch;
+    column-gap: 24px;
+    margin-right: 72px;
+    margin-left: 72px;
+
+    .quotes {
+      position: absolute;
+      top: 264px;
+      left: 334px;
+      flex-shrink: 0;
+      width: 40px;
+      height: 30px;
+    }
+
+    .metusFaucibusSedTurp {
+      display: -webkit-box;
+      flex-shrink: 0;
+      width: 331px;
+      height: 94px;
+      overflow: hidden;
+      line-height: 24px;
+      letter-spacing: 0;
+      color: #000000;
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      font-style: italic;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+    }
+
+    .amazingServices {
+      flex-shrink: 0;
+      line-height: 17px;
+      letter-spacing: 0;
+      color: #000000;
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .stars {
+      flex-shrink: 0;
+      width: 152px;
+      height: 24px;
+    }
+
+    .avatar {
+      flex-shrink: 0;
+      border-radius: 50px;
+      width: 64px;
+      height: 64px;
+      overflow: hidden;
+    }
+
+    .text2 {
+      display: inline-flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      row-gap: 16px;
+
+      .marcoKihn {
+        flex-shrink: 0;
+        line-height: 12px;
+        letter-spacing: 0;
+        color: #000000;
+        font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      .happyClient {
+        flex-shrink: 0;
+        line-height: 12px;
+        letter-spacing: 0;
+        color: #00000099;
+        font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+      }
+    }
+
+    .avatarText2 {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      column-gap: 16px;
+      margin-right: 149px;
+    }
+
+    .card {
+      display: flex;
+      position: relative;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      justify-content: space-between;
+      border-radius: 20px;
+      box-shadow: 0px 3px 8px 0px #3096890d;
+      background: #ffffff;
+      padding: 40px;
+      width: 416px;
+      min-width: 416px;
+      height: 400px;
+
+      .starsText2 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        margin-right: 5px;
+        row-gap: 40px;
+
+        .starsText {
+          display: inline-flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          margin-right: 124px;
+          row-gap: 24px;
+        }
+      }
+
+      .avatarText {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        column-gap: 16px;
+        margin-right: 158px;
+      }
+    }
+
+    .card2 {
+      display: flex;
+      position: relative;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      justify-content: space-between;
+      border-radius: 20px;
+      box-shadow: 0px 3px 8px 0px #3096890d;
+      background: #ffffff;
+      padding: 40px;
+      width: 416px;
+      min-width: 416px;
+      height: 400px;
+
+      .starsText4 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        margin-right: 5px;
+        row-gap: 40px;
+
+        .starsText3 {
+          display: inline-flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          margin-right: 122px;
+          row-gap: 24px;
+        }
+      }
+    }
+
+    .card3 {
+      display: flex;
+      position: relative;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      justify-content: space-between;
+      border-radius: 20px;
+      box-shadow: 0px 3px 8px 0px #3096890d;
+      background: #ffffff;
+      padding: 40px;
+      width: 416px;
+      min-width: 416px;
+      height: 400px;
+
+      .starsText6 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        margin-right: 5px;
+        row-gap: 40px;
+
+        .starsText5 {
+          display: inline-flex;
+          flex-direction: column;
+          flex-shrink: 0;
+          align-items: flex-start;
+          align-self: stretch;
+          margin-right: 83px;
+          row-gap: 24px;
+        }
+      }
+    }
+  }
+}

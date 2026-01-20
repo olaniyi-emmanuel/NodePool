@@ -1,0 +1,397 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #000000b2;
+  padding-right: 166px;
+  padding-left: 166px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  height: 782px;
+  row-gap: 100px;
+  background-image: url(/images/mkmu3smr-afrddp1.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  .check11 {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    overflow: hidden;
+  }
+
+  .header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    justify-content: space-between;
+    margin-right: -94px;
+    margin-left: -94px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    min-width: 1296px;
+
+    .logo {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: center;
+      column-gap: 10px;
+
+      .jobPortal {
+        flex-shrink: 0;
+        line-height: 14px;
+        letter-spacing: 0;
+        color: var(--Default-White, #ffffff);
+        font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+      }
+    }
+
+    .menu {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      column-gap: 20px;
+
+      .home {
+        flex-shrink: 0;
+        padding: 8px 12px;
+        line-height: 11px;
+        letter-spacing: 0;
+        color: #ffffff;
+        font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+      }
+
+      .jobs {
+        flex-shrink: 0;
+        opacity: 0.6;
+        padding: 8px 12px;
+        line-height: 11px;
+        letter-spacing: 0;
+        color: var(--Default-White, #ffffff);
+        font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+      }
+    }
+
+    .buttons {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: center;
+      column-gap: 20px;
+
+      .login {
+        flex-shrink: 0;
+        line-height: 11px;
+        letter-spacing: 0;
+        color: var(--Default-White, #ffffff);
+        font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      .button {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        column-gap: 10px;
+        border-radius: 8px;
+        background: #309689;
+        padding: 14px 20px;
+        height: 40px;
+        overflow: hidden;
+
+        .register {
+          flex-shrink: 0;
+          line-height: 11px;
+          letter-spacing: 0;
+          color: var(--Default-White, #ffffff);
+          font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 16px;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+
+  .textInputsIcons {
+    display: inline-flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: center;
+    align-self: stretch;
+    margin-right: 102px;
+    margin-left: 102px;
+    row-gap: 80px;
+
+    .textInputs {
+      display: inline-flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: center;
+      align-self: stretch;
+      row-gap: 40px;
+
+      .text {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        row-gap: 12px;
+
+        .findYourDreamJobToda {
+          flex-shrink: 0;
+          line-height: 80px;
+          letter-spacing: 0;
+          color: var(--Default-White, #ffffff);
+          font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 70px;
+          font-weight: 700;
+        }
+
+        .connectingTalentWith {
+          flex-shrink: 0;
+          align-self: stretch;
+          text-align: center;
+          letter-spacing: 0;
+          color: #ffffffcc;
+          font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 18px;
+          font-weight: 500;
+        }
+      }
+
+      .search2 {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        justify-content: center;
+        margin-right: 48px;
+        margin-left: 48px;
+        border-radius: 16px;
+        overflow: hidden;
+
+        .textIcons {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          column-gap: 20px;
+          background: #ffffff;
+          padding: 20px;
+
+          .chevronDown {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            overflow: hidden;
+          }
+
+          .jobTitleOrCompany {
+            flex-shrink: 0;
+            line-height: 19px;
+            letter-spacing: 0;
+            color: #00000080;
+            font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+          }
+
+          .text2 {
+            display: inline-flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 10px;
+            border-width: 0px 1px 0px 0px;
+            border-style: solid;
+            border-color: #c7c7c799;
+            padding: 20px 19px 20px 20px;
+          }
+
+          .textIcon {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 12px;
+            border-width: 0px 1px 0px 0px;
+            border-style: solid;
+            border-color: #c7c7c799;
+            width: 180px;
+          }
+
+          .textIcon2 {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            align-self: stretch;
+            column-gap: 12px;
+            width: 180px;
+          }
+        }
+
+        .button2 {
+          display: inline-flex;
+          flex-shrink: 0;
+          align-items: center;
+          align-self: stretch;
+          justify-content: center;
+          column-gap: 10px;
+          background: #309689;
+          padding: 14px 28px;
+          overflow: hidden;
+
+          .search {
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+            overflow: hidden;
+          }
+
+          .searchJob {
+            flex-shrink: 0;
+            line-height: 22px;
+            letter-spacing: 0;
+            color: #ffffff;
+            font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+
+    .iconsText {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      justify-content: space-between;
+      margin-right: 153px;
+      margin-left: 153px;
+      min-width: 600px;
+
+      .text3 {
+        display: inline-flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        row-gap: 12px;
+
+        .a25850 {
+          flex-shrink: 0;
+          line-height: 14px;
+          letter-spacing: 0;
+          color: #ffffff;
+          font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 20px;
+          font-weight: 700;
+        }
+
+        .jobs2 {
+          flex-shrink: 0;
+          line-height: 11px;
+          letter-spacing: 0;
+          color: #ffffffcc;
+          font-family: Figtree, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 16px;
+        }
+      }
+
+      .iconText {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        column-gap: 12px;
+        width: 160px;
+
+        .iconBg {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          column-gap: 10px;
+          border-radius: 178px;
+          background: #309689;
+          padding: 8px;
+          width: 60px;
+          height: 60px;
+          overflow: hidden;
+        }
+      }
+
+      .iconText2 {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        column-gap: 12px;
+        width: 160px;
+
+        .iconBg2 {
+          flex-shrink: 0;
+          border-radius: 178px;
+          width: 60px;
+          height: 60px;
+          overflow: hidden;
+        }
+      }
+    }
+  }
+
+  .logos2 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-end;
+    align-self: stretch;
+    justify-content: space-between;
+    margin-right: -166px;
+    margin-left: -166px;
+    background: #000000;
+    padding: 40px 72px;
+    min-width: 1440px;
+
+    .logo2 {
+      flex-shrink: 0;
+      width: 140px;
+      height: 48px;
+      overflow: hidden;
+    }
+
+    .logos {
+      flex-shrink: 0;
+      width: 121px;
+      height: 48px;
+      overflow: hidden;
+    }
+
+    .logo3 {
+      flex-shrink: 0;
+      width: 133px;
+      height: 48px;
+      overflow: hidden;
+    }
+
+    .logo4 {
+      flex-shrink: 0;
+      width: 127px;
+      height: 48px;
+      overflow: hidden;
+    }
+
+    .logo5 {
+      flex-shrink: 0;
+      width: 148px;
+      height: 48px;
+    }
+  }
+}
