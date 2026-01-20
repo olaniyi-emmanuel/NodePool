@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #000000;
+  padding: 100px 202px 60px;
+  width: 1440px;
+  height: 450px;
+  overflow: hidden;
+  row-gap: 80px;
+
+  .textIcons {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-start;
+    align-self: stretch;
+    justify-content: space-between;
+    margin-right: -130px;
+    margin-left: -130px;
+    min-width: 1296px;
+
+    .company {
+      flex-shrink: 0;
+      line-height: 24px;
+      letter-spacing: 0;
+      color: var(--Default-White, #ffffff);
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .logoTextIcon {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      row-gap: 40px;
+
+      .logo {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        column-gap: 10px;
+        margin-right: 303px;
+
+        .check11 {
+          flex-shrink: 0;
+          width: 28px;
+          height: 28px;
+          overflow: hidden;
+        }
+
+        .job {
+          flex-shrink: 0;
+          line-height: 15px;
+          letter-spacing: 0;
+          color: var(--Default-White, #ffffff);
+          font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 20px;
+          font-weight: 600;
+        }
+      }
+
+      .quisEnimPellentesque {
+        display: -webkit-box;
+        flex-shrink: 0;
+        align-self: stretch;
+        width: 377px;
+        overflow: hidden;
+        line-height: 32px;
+        letter-spacing: 0;
+        color: #ffffffcc;
+        font-family: Lexend, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+      }
+    }
+
+    .text2 {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      row-gap: 24px;
+
+      .text {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        row-gap: 16px;
+
+        .aboutUs {
+          flex-shrink: 0;
+          line-height: 26px;
+          letter-spacing: 0;
+          color: var(--Default-White, #ffffff);
+          font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 16px;
+        }
+      }
+    }
+
+    .text4 {
+      display: inline-flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      row-gap: 24px;
+
+      .text3 {
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+        align-items: flex-start;
+        align-self: stretch;
+        row-gap: 16px;
+
+        .telecomunications {
+          flex-shrink: 0;
+          line-height: 12px;
+          letter-spacing: 0;
+          color: var(--Default-White, #ffffff);
+          font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 16px;
+        }
+      }
+    }
+
+    .textInputButton {
+      display: inline-flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      row-gap: 16px;
+
+      .euNuncPretiumVitaePl {
+        display: -webkit-box;
+        flex-shrink: 0;
+        align-self: stretch;
+        overflow: hidden;
+        line-height: 16px;
+        letter-spacing: 0;
+        color: #ffffffcc;
+        font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+      }
+
+      .input {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        align-self: stretch;
+        border: 1px solid #ffffff99;
+        border-radius: 12px;
+        padding: 19px 190px 19px 20px;
+        overflow: hidden;
+
+        .emailAddress {
+          line-height: 16px;
+          letter-spacing: 0;
+          color: #ffffff99;
+          font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 14px;
+        }
+      }
+
+      .button {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        column-gap: 10px;
+        border-radius: 12px;
+        background: #309689;
+        padding: 15px 40px;
+        width: 306px;
+        height: 50px;
+        overflow: hidden;
+
+        .subscribeNow {
+          flex-shrink: 0;
+          line-height: 19px;
+          letter-spacing: 0;
+          color: #ffffff;
+          font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+
+  .text6 {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-end;
+    align-self: stretch;
+    justify-content: space-between;
+    margin-right: -130px;
+    margin-left: -130px;
+    min-width: 1296px;
+
+    .aCopyrightJobPortal2 {
+      flex-shrink: 0;
+      line-height: 26px;
+      letter-spacing: 0;
+      color: #ffffff80;
+      font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+      font-size: 14px;
+    }
+
+    .text5 {
+      display: inline-flex;
+      flex-shrink: 0;
+      align-items: flex-end;
+      column-gap: 20px;
+
+      .privacyPolicy {
+        flex-shrink: 0;
+        line-height: 26px;
+        letter-spacing: 0;
+        color: var(--Default-White, #ffffff);
+        font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        text-decoration: underline;
+      }
+    }
+  }
+}
